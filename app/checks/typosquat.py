@@ -1,10 +1,16 @@
 import difflib
 import os
+import re
 from typing import List, Optional
 
 DATA_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "data", "top_packages.txt")
 
 _POPULAR_PACKAGES: Optional[List[str]] = None
+
+
+def normalize_package_name(name: str) -> str:
+    """Normalize a package name according to PEP 503."""
+    return re.sub(r"[-_.]+", "-", name.strip().lower())
 
 
 def get_popular_packages() -> List[str]:
@@ -39,17 +45,20 @@ def find_similar(name: str, threshold: float = 0.85) -> List[str]:
     """
     Find popular packages with similarity above threshold that are not identical.
     """
-    target = name.strip().lower()
+    target = normalize_package_name(name)
     popular_pkgs = get_popular_packages()
+    normalized_popular = {normalize_package_name(pkg) for pkg in popular_pkgs}
+    if target in normalized_popular:
+        return []
+
     matches: List[str] = []
 
     for pkg in popular_pkgs:
-        pkg_lower = pkg.lower()
-        if pkg_lower == target:
-            # Skip identical packages
+        pkg_norm = normalize_package_name(pkg)
+        if pkg_norm == target:
             continue
 
-        similarity = difflib.SequenceMatcher(None, target, pkg_lower).ratio()
+        similarity = difflib.SequenceMatcher(None, target, pkg_norm).ratio()
         if similarity >= threshold:
             matches.append(pkg)
 

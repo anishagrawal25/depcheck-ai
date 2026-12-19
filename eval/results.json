@@ -1,24 +1,24 @@
 {
   "rule": {
-    "tp": 5,
+    "tp": 10,
     "fp": 0,
     "fn": 0,
-    "tn": 3,
+    "tn": 95,
     "precision": 1.0,
     "recall": 1.0,
     "f1": 1.0,
     "false_positive_rate": 0.0,
-    "avg_latency": 0.7266
+    "avg_latency": 2.8765
   },
   "agent": {
-    "tp": 5,
+    "tp": 10,
     "fp": 0,
     "fn": 0,
-    "tn": 3,
+    "tn": 95,
     "precision": 1.0,
     "recall": 1.0,
     "f1": 1.0,
     "false_positive_rate": 0.0,
-    "avg_latency": 0.0249
+    "avg_latency": 0.0129
   }
 }

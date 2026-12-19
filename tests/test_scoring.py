@@ -100,3 +100,25 @@ def test_score_package_with_vulnerabilities():
     assert finding.risk_score == 0.05
     assert any("2 known vulnerability/vulnerabilities" in r for r in finding.reasons)
     assert any("GHSA-1234" in r for r in finding.reasons)
+
+
+def test_score_package_release_count_boundary():
+    three_releases = PackageSignals(
+        name="niche-pkg",
+        exists=True,
+        age_days=500,
+        release_count=3,
+        has_repo=True,
+    )
+    assert score_package(three_releases, similar=[]).risk_score == 0.0
+
+    two_releases = PackageSignals(
+        name="niche-pkg",
+        exists=True,
+        age_days=500,
+        release_count=2,
+        has_repo=True,
+    )
+    finding = score_package(two_releases, similar=[])
+    assert finding.risk_score == 0.2
+    assert any("low release count (2 release(s)" in r for r in finding.reasons)

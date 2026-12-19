@@ -23,6 +23,8 @@ IMPORT_TO_PYPI: Dict[str, str] = {
     "Crypto": "pycryptodome",
     "OpenSSL": "pyOpenSSL",
     "socketio": "python-socketio",
+    "Evtx": "python-evtx",
+    "mt940": "mt-940",
 }
 
 

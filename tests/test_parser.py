@@ -63,6 +63,8 @@ def test_to_pypi_name_mappings():
     assert to_pypi_name("yaml") == "PyYAML"
     assert to_pypi_name("bs4") == "beautifulsoup4"
     assert to_pypi_name("dotenv") == "python-dotenv"
+    assert to_pypi_name("Evtx") == "python-evtx"
+    assert to_pypi_name("mt940") == "mt-940"
     assert to_pypi_name("requests") == "requests"
     assert to_pypi_name("fastapi") == "fastapi"
 
