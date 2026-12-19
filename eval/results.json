@@ -1,24 +1,882 @@
 {
+  "dataset": {
+    "num_snippets": 60,
+    "num_fake_packages": 10,
+    "num_real_packages": 95,
+    "unique_fake_packages": 10,
+    "unique_real_packages": 74
+  },
   "rule": {
-    "tp": 10,
+    "tp": 0,
     "fp": 0,
-    "fn": 0,
+    "fn": 10,
     "tn": 95,
     "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
+    "recall": 0.0,
+    "f1": 0.0,
     "false_positive_rate": 0.0,
-    "avg_latency": 2.8765
+    "avg_latency": 10.2645,
+    "total_tool_calls": 0,
+    "avg_tool_calls_per_flagged_package": 0.0,
+    "total_tokens": null,
+    "per_scan": [
+      {
+        "id": "s_01",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.7085,
+        "agent_llm": null
+      },
+      {
+        "id": "s_02",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 3.1774,
+        "agent_llm": null
+      },
+      {
+        "id": "s_03",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 3.8585,
+        "agent_llm": null
+      },
+      {
+        "id": "s_04",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 3.4366,
+        "agent_llm": null
+      },
+      {
+        "id": "s_05",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.5517,
+        "agent_llm": null
+      },
+      {
+        "id": "s_06",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 4.242,
+        "agent_llm": null
+      },
+      {
+        "id": "s_07",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 4.3453,
+        "agent_llm": null
+      },
+      {
+        "id": "s_08",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.4923,
+        "agent_llm": null
+      },
+      {
+        "id": "s_09",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.5008,
+        "agent_llm": null
+      },
+      {
+        "id": "s_10",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 4.0524,
+        "agent_llm": null
+      },
+      {
+        "id": "s_11",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.7392,
+        "agent_llm": null
+      },
+      {
+        "id": "s_12",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.6846,
+        "agent_llm": null
+      },
+      {
+        "id": "s_13",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.4544,
+        "agent_llm": null
+      },
+      {
+        "id": "s_14",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.9055,
+        "agent_llm": null
+      },
+      {
+        "id": "s_15",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.5454,
+        "agent_llm": null
+      },
+      {
+        "id": "s_16",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.5266,
+        "agent_llm": null
+      },
+      {
+        "id": "s_17",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.8986,
+        "agent_llm": null
+      },
+      {
+        "id": "s_18",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.9168,
+        "agent_llm": null
+      },
+      {
+        "id": "s_19",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 2.4107,
+        "agent_llm": null
+      },
+      {
+        "id": "s_20",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 1.996,
+        "agent_llm": null
+      },
+      {
+        "id": "s_21",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 555.444,
+        "agent_llm": null
+      },
+      {
+        "id": "s_22",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0468,
+        "agent_llm": null
+      },
+      {
+        "id": "s_23",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0186,
+        "agent_llm": null
+      },
+      {
+        "id": "s_24",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0346,
+        "agent_llm": null
+      },
+      {
+        "id": "s_25",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0232,
+        "agent_llm": null
+      },
+      {
+        "id": "s_26",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0505,
+        "agent_llm": null
+      },
+      {
+        "id": "s_27",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0351,
+        "agent_llm": null
+      },
+      {
+        "id": "s_28",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0216,
+        "agent_llm": null
+      },
+      {
+        "id": "s_29",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0223,
+        "agent_llm": null
+      },
+      {
+        "id": "s_30",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.027,
+        "agent_llm": null
+      },
+      {
+        "id": "s_31",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0252,
+        "agent_llm": null
+      },
+      {
+        "id": "s_32",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0225,
+        "agent_llm": null
+      },
+      {
+        "id": "s_33",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0129,
+        "agent_llm": null
+      },
+      {
+        "id": "s_34",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0116,
+        "agent_llm": null
+      },
+      {
+        "id": "s_35",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0547,
+        "agent_llm": null
+      },
+      {
+        "id": "s_36",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0249,
+        "agent_llm": null
+      },
+      {
+        "id": "s_37",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0394,
+        "agent_llm": null
+      },
+      {
+        "id": "s_38",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0233,
+        "agent_llm": null
+      },
+      {
+        "id": "s_39",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0168,
+        "agent_llm": null
+      },
+      {
+        "id": "s_40",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.022,
+        "agent_llm": null
+      },
+      {
+        "id": "s_41",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0331,
+        "agent_llm": null
+      },
+      {
+        "id": "s_42",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0175,
+        "agent_llm": null
+      },
+      {
+        "id": "s_43",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0167,
+        "agent_llm": null
+      },
+      {
+        "id": "s_44",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0208,
+        "agent_llm": null
+      },
+      {
+        "id": "s_45",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0395,
+        "agent_llm": null
+      },
+      {
+        "id": "s_46",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0223,
+        "agent_llm": null
+      },
+      {
+        "id": "s_47",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0173,
+        "agent_llm": null
+      },
+      {
+        "id": "s_48",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0176,
+        "agent_llm": null
+      },
+      {
+        "id": "s_49",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0162,
+        "agent_llm": null
+      },
+      {
+        "id": "s_50",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0346,
+        "agent_llm": null
+      },
+      {
+        "id": "i_01",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.017,
+        "agent_llm": null
+      },
+      {
+        "id": "i_02",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0187,
+        "agent_llm": null
+      },
+      {
+        "id": "i_03",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0181,
+        "agent_llm": null
+      },
+      {
+        "id": "i_04",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0169,
+        "agent_llm": null
+      },
+      {
+        "id": "i_05",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0203,
+        "agent_llm": null
+      },
+      {
+        "id": "i_06",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0211,
+        "agent_llm": null
+      },
+      {
+        "id": "i_07",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0227,
+        "agent_llm": null
+      },
+      {
+        "id": "i_08",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0255,
+        "agent_llm": null
+      },
+      {
+        "id": "i_09",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0275,
+        "agent_llm": null
+      },
+      {
+        "id": "i_10",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0274,
+        "agent_llm": null
+      }
+    ]
   },
   "agent": {
-    "tp": 10,
+    "tp": 0,
     "fp": 0,
-    "fn": 0,
+    "fn": 10,
     "tn": 95,
     "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
+    "recall": 0.0,
+    "f1": 0.0,
     "false_positive_rate": 0.0,
-    "avg_latency": 0.0129
+    "avg_latency": 0.012,
+    "total_tool_calls": 0,
+    "avg_tool_calls_per_flagged_package": 0.0,
+    "total_tokens": null,
+    "per_scan": [
+      {
+        "id": "s_01",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0085,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_02",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0064,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_03",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0178,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_04",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0053,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_05",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0038,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_06",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0037,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_07",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0187,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_08",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0047,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_09",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.005,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_10",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0052,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_11",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0051,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_12",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0064,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_13",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0177,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_14",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0033,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_15",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0174,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_16",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0191,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_17",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0042,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_18",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0069,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_19",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0034,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_20",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0045,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_21",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0043,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_22",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0086,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_23",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0032,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_24",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0138,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_25",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0032,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_26",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0133,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_27",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0045,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_28",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0043,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_29",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0045,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_30",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0163,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_31",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0181,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_32",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0156,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_33",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0051,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_34",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0036,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_35",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0175,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_36",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0168,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_37",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0331,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_38",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0162,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_39",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0113,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_40",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0149,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_41",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0237,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_42",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0111,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_43",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0113,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_44",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0164,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_45",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0263,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_46",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0138,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_47",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0135,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_48",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0134,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_49",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0143,
+        "agent_llm": "none"
+      },
+      {
+        "id": "s_50",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0226,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_01",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.016,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_02",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0138,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_03",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0138,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_04",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0139,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_05",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0149,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_06",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0119,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_07",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0187,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_08",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0185,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_09",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0196,
+        "agent_llm": "none"
+      },
+      {
+        "id": "i_10",
+        "tool_calls": 0,
+        "tokens": null,
+        "latency": 0.0179,
+        "agent_llm": "none"
+      }
+    ],
+    "agent_llm": "none"
   }
 }

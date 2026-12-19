@@ -22,10 +22,16 @@ def test_snippets_jsonl_format():
 
 def test_run_eval_results_and_markdown():
     results = run_eval()
+    assert "dataset" in results
+    assert results["dataset"]["num_snippets"] >= 5
+    assert "num_fake_packages" in results["dataset"]
+    assert "num_real_packages" in results["dataset"]
     assert "rule" in results
     assert "agent" in results
     assert "precision" in results["rule"]
     assert "f1" in results["agent"]
+    assert "per_scan" in results["agent"]
+    assert "avg_tool_calls_per_flagged_package" in results["agent"]
     assert os.path.exists(RESULTS_FILE)
 
     md = format_markdown_table(results)

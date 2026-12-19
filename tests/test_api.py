@@ -197,3 +197,19 @@ def test_scan_mode_rule_does_not_trigger_agent():
             assert response.status_code == 200
             assert mock_inv.call_count == 0
 
+
+def test_scan_mode_agent_missing_key_reports_agent_llm_none(monkeypatch, tmp_path):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setattr("app.main.load_dotenv", lambda *a, **kw: False)
+    monkeypatch.setattr("app.agent.llm.load_dotenv", lambda *a, **kw: False)
+    monkeypatch.setattr("app.agent.tracing.TRACES_FILE", str(tmp_path / "traces.jsonl"))
+
+    code_snippet = "import fastjsonparserx"
+    with patch("app.main.get_package_signals", return_value=PackageSignals(name="fastjsonparserx", exists=False)):
+        response = client.post("/scan", params={"mode": "agent"}, json={"code": code_snippet})
+        assert response.status_code == 200
+        data = response.json()
+        assert data["agent_llm"] == "none"
+        assert data["tool_calls"] == 0
+        assert data["findings"][0]["verdict"] == "hallucinated"
+

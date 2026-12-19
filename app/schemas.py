@@ -23,6 +23,10 @@ class Finding(BaseModel):
 class ScanReport(BaseModel):
     findings: List[Finding] = Field(default_factory=list)
     scanned_imports: int
+    agent_llm: Optional[str] = None
+    tool_calls: int = 0
+    tokens: Optional[int] = None
+    latency: Optional[float] = None
 
 
 class ScanRequest(BaseModel):
